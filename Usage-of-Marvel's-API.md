@@ -1,1 +1,1 @@
-To be able to use [Marvel's API](https://developer.marvel.com/), you'll need to provide your API key's [here](https://github.com/PabloGallazzi/java-spring/blob/master/src/main/java/services/MarvelApiService.java#L37)
+To be able to use [Marvel's API](https://developer.marvel.com/), you'll need to provide your API key's [here](https://github.com/PabloGallazzi/java-spring/blob/master/src/main/java/services/MarvelApiService.java#L36-L37)
